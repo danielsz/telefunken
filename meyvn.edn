@@ -1,7 +1,7 @@
 {:pom
  {:group-id "org.danielsz",
   :artifact-id "telefunken",
-  :version "0.2.7",
+  :version "0.2.8",
   :name "telefunken"},
  :packaging
  {:uberjar
