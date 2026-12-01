@@ -14,7 +14,10 @@
 (defn config [] {:host (System/getProperty "telefunken.smtp.host")
                  :user (System/getProperty "telefunken.smtp.user")
                  :pass (System/getProperty "telefunken.smtp.password")
-                 :port (Integer. ^String (System/getProperty "telefunken.smtp.port"))})
+                 :port (Integer. ^String (System/getProperty "telefunken.smtp.port"))
+                 :connectiontimeout (or (System/getProperty "telefunken.smtp.connectiontimeout") "10000")
+                 :timeout (or (System/getProperty "telefunken.smtp.timeout") "30000")
+                 :writetimeout (or (System/getProperty "telefunken.smtp.writetimeout") "30000")})
 
 (defn email
   "attachments is a vector of maps"
